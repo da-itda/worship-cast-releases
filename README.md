@@ -12,9 +12,6 @@
 | Mac (Apple 칩: M1 이후) | `Worship-Cast-itda-버전-mac-arm64.dmg` |
 | Mac (Intel) | `Worship-Cast-itda-버전-mac-x64.dmg` |
 
-- Windows 설치 파일은 LaonCross Inc. 이름으로 서명되어 있습니다.
-- Mac 앱은 Apple 공증을 받았습니다.
-
 ## 업데이트
 
 설치한 뒤에는 프로그램이 새 버전을 스스로 받아 두고, 프로그램을 끝낼 때 설치합니다. 예배 중에 스스로 다시 시작하지 않습니다. 설정 › 업데이트에서 지금 확인하거나, 송출하지 않을 때 [다시 시작해 설치]를 누를 수 있습니다.
